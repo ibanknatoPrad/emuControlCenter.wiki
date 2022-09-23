@@ -50,3 +50,22 @@ potentially duplicate the graph size.
 
 http://people.eecs.berkeley.edu/~alanmi/publications/2005/tech05_fraigs.pdf
 
+2.3 Structural Hashing
+Structural hashing (strashing) of AIGs introduces partial
+canonicity into the AIG structure. When a new AND-gate is added
+to the graph, several logic levels of the fanin AND-gates are
+mapped into a canonical form. Although the resulting AIG is not
+canonical, it contains sub-graphs, which are canonical as long as
+they have less than the given number of logic levels.
+No strashing: When an AIG is constructed without strashing,
+AND-gates are added one at a time without checking whether an
+AND-gate with the same fanins already exists in the graph.
+One-level strashing: When a new AND-gate is added, checks is
+performed for a node with the same fanins (up to permutation).
+Two-level strashing: In the pre-computation phase, all two-level
+AND-INV combinations are enumerated and, for each Boolean
+function realizable by a two-level AIG, one representation is
+selected as the representative one. In the AIG construction phase,
+when adding a new AND-gate, the canonical form of the two-level
+AIG rooted in this gate is constructed, which may require building
+new AND-gates for the fanins. 
