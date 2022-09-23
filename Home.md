@@ -8,6 +8,8 @@ svg links
 
 https://github.com/PhoenixInteractiveNL/emuControlCenter/search?l=SVG
 
+https://ibanknatoprad.github.io/emuControlCenter/ecc-docs/Home.htm
+
 Unix
 
 https://github.com/imatyas/ADAC/wiki#current-adac
