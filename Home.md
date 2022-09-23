@@ -103,6 +103,10 @@ https://people.eecs.berkeley.edu/~alanmi/abc/abc.htm
 
 people.eecs.berkeley.edu = იბეY ელ ე კრედ $© = dc ეეე₾ რŒრ (!) вераятно нынче исчезнувшА_Я ©ивилиза©$ион считала₽, когда ₽е_шат э_ту формэл wire на деревях ... дежА. а мне так грустно что моя фав@рДитА никагда не держалЯ® вруках, что другая удивлялась, делали замеры и хотели показать падруга чтоб им тоже стало радостно прочувствовав сама и подтвердив правильность дележа мвА. 
 
+If we should sleep together, we should wake up in one wreality (2+1)= 5 <3 formel1.
+
+https://web.mit.edu/Saltzer/www/publications/patent/4438520.html
+
 EkA'$ ბარ©ე₾ი მამ©ყჸuრებია (©kamჶem). 
 
 ₽$ აღარ გაიხადო თავი, daia მე ეგეთი ფუმფულაც მაწყობს!
