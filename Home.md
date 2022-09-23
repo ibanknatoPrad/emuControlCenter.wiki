@@ -18,6 +18,8 @@ wiki
 
 https://github.com/ibanknatoPrad/emuControlCenter-wiki
 
+https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki
+
 Definition. The function of an AIG node n, denoted fn(x), is a
 Boolean function of the logic cone rooted in node n and expressed
 in terms of the PI variables x assigned to the leaves of the AIG.
